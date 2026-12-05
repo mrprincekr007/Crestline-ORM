@@ -11,11 +11,10 @@
   <meta property="og:description" content="Defamatory videos, fake reviews, negative articles and leaked content — removed and deindexed across 18 platforms. Quietly. Lawfully. With proof.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" as="image" href="assets/images/hero-assistant.png">
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
-  <link rel="stylesheet" href="assets/css/theme.css">
-  <link rel="stylesheet" href="assets/css/home.css">
-  <script src="assets/js/main.js" defer></script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/index.css">
+  <script src="assets/js/base.js" defer></script>
+  <script src="assets/js/index.js" defer></script>
 </head>
 <body id="top" data-page="home">
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -24,7 +23,7 @@
 
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="./" aria-label="Crestline ORM home">
+      <a class="brand" href="index.html" aria-label="Crestline ORM home">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none">
             <path d="M12 2.5 20 5.6v5.8c0 4.9-3.3 8.6-8 10.6-4.7-2-8-5.7-8-10.6V5.6L12 2.5Z" fill="rgba(99,245,200,.1)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
@@ -35,7 +34,7 @@
       </a>
 
       <nav class="nav" id="primaryNav" aria-label="Primary">
-        <a class="nav-link" data-nav="home" href="./">Home</a>
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
         <div class="nav-item has-dropdown" data-nav-group="services">
           <button class="nav-link nav-trigger" type="button" data-nav="services" aria-expanded="false" aria-haspopup="true" aria-controls="navServices">
             Services
@@ -43,22 +42,22 @@
           </button>
           <div class="nav-dropdown" id="navServices">
             <div class="nav-dropdown-panel">
-              <a class="nav-dropdown-link" href="services">
+              <a class="nav-dropdown-link" href="services.html">
                 <span>Services overview</span>
                 <small>Damage types and lawful routes</small>
               </a>
-              <a class="nav-dropdown-link" href="services#coverage">
+              <a class="nav-dropdown-link" href="services.html#coverage">
                 <span>Platform coverage</span>
                 <small>18 platforms, 30+ removal routes</small>
               </a>
-              <a class="nav-dropdown-link" href="services#platformGrid">
+              <a class="nav-dropdown-link" href="services.html#platformGrid">
                 <span>Build a private case</span>
                 <small>Select the links you need reviewed</small>
               </a>
             </div>
           </div>
         </div>
-        <a class="nav-link" data-nav="results" href="results">Results</a>
+        <a class="nav-link" data-nav="results" href="results.html">Results</a>
         <div class="nav-item has-dropdown" data-nav-group="company">
           <button class="nav-link nav-trigger" type="button" data-nav="company" aria-expanded="false" aria-haspopup="true" aria-controls="navCompany">
             Company
@@ -66,15 +65,15 @@
           </button>
           <div class="nav-dropdown" id="navCompany">
             <div class="nav-dropdown-panel">
-              <a class="nav-dropdown-link" href="about">
+              <a class="nav-dropdown-link" href="about.html">
                 <span>About Crestline ORM</span>
                 <small>Quiet by design</small>
               </a>
-              <a class="nav-dropdown-link" href="faq">
+              <a class="nav-dropdown-link" href="faq.html">
                 <span>FAQ</span>
                 <small>Questions before intake</small>
               </a>
-              <a class="nav-dropdown-link" href="contact">
+              <a class="nav-dropdown-link" href="contact.html">
                 <span>Private intake</span>
                 <small>Send the link confidentially</small>
               </a>
@@ -88,23 +87,23 @@
           </button>
           <div class="nav-dropdown" id="navLegal">
             <div class="nav-dropdown-panel">
-              <a class="nav-dropdown-link" href="legal"><span>Legal center</span></a>
-              <a class="nav-dropdown-link" href="privacy-policy"><span>Privacy Policy</span></a>
-              <a class="nav-dropdown-link" href="terms-of-service"><span>Terms of Service</span></a>
-              <a class="nav-dropdown-link" href="refund-policy"><span>Refund Policy</span></a>
-              <a class="nav-dropdown-link" href="disclaimer"><span>Disclaimer</span></a>
-              <a class="nav-dropdown-link" href="dmca-policy"><span>DMCA Policy</span></a>
-              <a class="nav-dropdown-link" href="acceptable-use-policy"><span>Acceptable Use</span></a>
-              <a class="nav-dropdown-link" href="cookie-policy"><span>Cookie Policy</span></a>
+              <a class="nav-dropdown-link" href="legal.html"><span>Legal center</span></a>
+              <a class="nav-dropdown-link" href="privacy-policy.html"><span>Privacy Policy</span></a>
+              <a class="nav-dropdown-link" href="terms-of-service.html"><span>Terms of Service</span></a>
+              <a class="nav-dropdown-link" href="refund-policy.html"><span>Refund Policy</span></a>
+              <a class="nav-dropdown-link" href="disclaimer.html"><span>Disclaimer</span></a>
+              <a class="nav-dropdown-link" href="dmca-policy.html"><span>DMCA Policy</span></a>
+              <a class="nav-dropdown-link" href="acceptable-use-policy.html"><span>Acceptable Use</span></a>
+              <a class="nav-dropdown-link" href="cookie-policy.html"><span>Cookie Policy</span></a>
             </div>
           </div>
         </div>
-        <a class="btn btn-primary btn-sm nav-mobile-cta" href="contact">Open a case</a>
+        <a class="btn btn-primary btn-sm nav-mobile-cta" href="contact.html">Connect</a>
       </nav>
 
       <div class="header-actions">
-        <span class="intake-status"><span class="status-dot" aria-hidden="true"></span>Private intake open</span>
-        <a class="btn btn-primary btn-sm header-cta magnetic" href="contact">Open a case</a>
+        <a class="intake-status" href="tel:+919263512507" aria-label="Call Crestline ORM at +91 92635 12507"><span class="status-dot" aria-hidden="true"></span>+91 92635 12507</a>
+        <a class="btn btn-primary btn-sm header-cta magnetic" href="contact.html">Connect</a>
         <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
           <span></span>
           <span></span>
@@ -124,7 +123,7 @@
             <strong>Crestline ORM Assistant</strong>
           </div>
           <p>Discover how we turn harmful search results, fake reviews and leaked content into a private, documented removal process.</p>
-          <a class="btn btn-primary btn-lg magnetic" href="contact">Book a private call
+          <a class="btn btn-primary btn-lg magnetic" href="contact.html">Book a private call
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
           </a>
         </div>
@@ -150,7 +149,7 @@
             </div>
           </div>
           <p>Explore <strong>18 platforms</strong> and 30+ removal routes. One confidential desk.</p>
-          <a class="bt-round-arrow" href="services" aria-label="Explore platform coverage">
+          <a class="bt-round-arrow" href="services.html" aria-label="Explore platform coverage">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
           </a>
         </div>
@@ -158,7 +157,7 @@
         <div class="bt-art reveal">
           <div class="bt-blob" aria-hidden="true"></div>
           <img class="bt-person" src="assets/images/hero-assistant.png" width="522" height="982" alt="Illustration of a Crestline ORM private desk assistant holding a laptop" fetchpriority="high">
-          <a class="bt-play" href="about">
+          <a class="bt-play" href="about.html">
             <span class="bt-play-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10-6.5-10-6.5Z"/></svg>
             </span>
@@ -182,7 +181,7 @@
             <div class="bt-dark-head">
               <h2 id="bt-dark-title">Reputation defense at your fingertips.</h2>
             </div>
-            <a class="bt-btn-light" href="services">Learn why Crestline ORM
+            <a class="bt-btn-light" href="services.html">Learn why Crestline ORM
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
             </a>
             <div class="bt-dark-grid">
@@ -253,7 +252,7 @@
               <h3>Check our <em>platform coverage.</em></h3>
               <p>18 platforms. Search, social, video, messaging, commerce and leaks.</p>
             </div>
-            <a class="bt-round-arrow" href="services" aria-label="Explore platform coverage">
+            <a class="bt-round-arrow" href="services.html" aria-label="Explore platform coverage">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </div>
@@ -284,7 +283,7 @@
               <li>Escalation and documentation</li>
             </ul>
             <div class="bt-route-price"><strong>Scope-based</strong><small>No payment through this site</small></div>
-            <a class="btn btn-light" href="contact">Request a private call</a>
+            <a class="btn btn-light" href="contact.html">Request a private call</a>
           </article>
 
           <article class="bt-route-card reveal">
@@ -299,7 +298,7 @@
               <li>Clear outcome record</li>
             </ul>
             <div class="bt-route-price"><strong>Custom quote</strong><small>After a private assessment</small></div>
-            <a class="btn btn-outline" href="contact">Send a link</a>
+            <a class="btn btn-outline" href="contact.html">Send a link</a>
           </article>
         </div>
       </div>
@@ -368,7 +367,7 @@
             <p class="bt-eyebrow">Private intake</p>
             <h2 id="bt-cta-title">Ready to take control of your <em>digital presence?</em></h2>
             <p>Send the link. We will tell you plainly whether there is a lawful route and what it requires.</p>
-            <a class="btn btn-light btn-lg" href="contact">Book a private call
+            <a class="btn btn-light btn-lg" href="contact.html">Book a private call
               <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
             </a>
           </div>
@@ -388,30 +387,31 @@
           <div class="footer-col">
             <h4>Explore</h4>
             <ul>
-              <li><a href="services">Services</a></li>
-              <li><a href="results">Results</a></li>
-              <li><a href="about">About</a></li>
-              <li><a href="faq">FAQ</a></li>
-              <li><a href="contact">Contact</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="results.html">Results</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h4>Legal</h4>
             <ul>
-              <li><a href="privacy-policy">Privacy</a></li>
-              <li><a href="terms-of-service">Terms</a></li>
-              <li><a href="refund-policy">Refunds</a></li>
-              <li><a href="disclaimer">Disclaimer</a></li>
-              <li><a href="legal">All legal</a></li>
+              <li><a href="privacy-policy.html">Privacy</a></li>
+              <li><a href="terms-of-service.html">Terms</a></li>
+              <li><a href="refund-policy.html">Refunds</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+              <li><a href="legal.html">All legal</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h4>Contact</h4>
             <ul>
-              <li><a data-channel="whatsapp" href="contact">WhatsApp</a></li>
-              <li><a data-channel="telegram" href="contact">Telegram</a></li>
-              <li><a data-channel="email" href="contact">Email</a></li>
-              <li><a href="contact">Private intake</a></li>
+              <li><a data-channel="whatsapp" href="contact.html">WhatsApp</a></li>
+              <li><a data-channel="telegram" href="contact.html">Telegram</a></li>
+              <li><a data-channel="email" href="contact.html">Email</a></li>
+              <li><a href="tel:+919263512507">Call +91 92635 12507</a></li>
+              <li><a href="contact.html">Private intake</a></li>
             </ul>
           </div>
         </div>
