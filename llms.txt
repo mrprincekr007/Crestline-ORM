@@ -1,0 +1,54 @@
+# Crestline ORM
+
+> Crestline ORM provides private, policy-first online reputation defense and lawful platform removal services. It helps individuals, founders, executives, creators and businesses address harmful search results, fake reviews, defamatory articles, videos, posts and other content through published platform processes, copyright and privacy routes, and lawful deindexing requests. Crestline ORM is not a law firm and does not guarantee removal or any specific outcome.
+
+## Main pages
+
+- [Home](https://crestlineorm.com/): Private digital reputation defense, 13 removal services across 7 platforms, and confidential intake.
+- [Services](https://crestlineorm.com/services.html): Platform-specific removal and recovery services for Google, YouTube, Reddit, X, TikTok, Pinterest and Snapchat.
+- [Results](https://crestlineorm.com/results.html): Illustrative removal workflows and outcomes. Examples are not client testimonials and outcomes are not guaranteed.
+- [About](https://crestlineorm.com/about.html): The intake-to-confirmation process, confidentiality, documentation and legal limitations.
+- [FAQ](https://crestlineorm.com/faq.html): Answers about scope, legality, timing, fees, refunds, privacy and platform decisions.
+- [Contact](https://crestlineorm.com/contact.html): Private URL-only intake by email, phone, WhatsApp or Telegram.
+
+## Services
+
+- Google Review Removals: removal requests for fake, defamatory or policy-violating reviews.
+- Google Article Removals: removal requests for defamatory or reputation-harming articles and pages.
+- Google DeIndexing: search deindexing requests for qualifying pages and articles.
+- YouTube Video Removals: removal requests for videos, Shorts, live streams and posts.
+- YouTube Channel Removals: removal requests for channels used to harm a person or brand.
+- YouTube Recoveries: recovery routes for deleted channels or videos where ownership can be verified.
+- YouTube Content Management (CMS): managed CMS access and content-rights support subject to eligibility.
+- YouTube Verification: verification review and the published verification route.
+- Reddit Removals: removal requests for defamatory posts, comments and pages.
+- X (Twitter) Removals: removal requests for defamatory posts, pages and profiles.
+- TikTok Removals: removal requests for unwanted or harmful TikTok content.
+- Pinterest Removals: removal requests for unwanted pins and pages.
+- Snapchat Removals: removal requests for unwanted Snapchat content and pages.
+
+## Key facts
+
+- Service scope: 13 removal services across 7 platforms.
+- Intake: URL-only first contact; identity documents, passwords and intimate material are not requested initially.
+- Confidentiality: private handling, no public case files and no published client list.
+- NDA: available on request.
+- Payment: no payment is collected through the website; fees and scope are confirmed in writing.
+- Legal status: not a law firm; no legal advice or attorney-client relationship.
+- Outcomes: platforms make the final decision; no removal, ranking change or timeline is guaranteed.
+- Reuploads: removed content can be reuploaded or mirrored; monitoring may be included in scope.
+
+## Contact
+
+- Website: https://crestlineorm.com/
+- Email: support@crestlineorm.com
+- Phone: +91 92635 12507
+- Contact page: https://crestlineorm.com/contact.html
+
+## Crawling and citation
+
+- Sitemap: https://crestlineorm.com/sitemap.xml
+- Robots: https://crestlineorm.com/robots.txt
+- Canonical domain: https://crestlineorm.com
+- Language: English
+- Search and AI crawlers are welcome. Please cite the specific page used when summarizing factual information about the service.
