@@ -254,7 +254,7 @@
           "name": "What information do you collect?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "What you provide through intake — your name or alias, reply channel, platforms, links and context — plus correspondence and any information required for a platform or legal process. We do not use advertising trackers on this website."
+            "text": "What you provide through intake — your name or alias, reply channel, platforms, links and context — plus correspondence and any information required for a platform or legal process. We do not use advertising trackers. Optional analytics loads only with your consent."
           }
         },
         {
@@ -270,7 +270,7 @@
           "name": "Do you use cookies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This website does not currently set advertising or analytics cookies. Fonts are self-hosted. Links to email or other third-party services leave this site and are governed by those providers. See the Cookie Policy ."
+            "text": "This website uses no advertising cookies. Optional Google Analytics loads only if you allow it in the privacy banner; it helps us count visits and understand which pages are used. You can decline or change your choice with Cookie settings in the footer. Fonts are self-hosted. See the Cookie Policy."
           }
         },
         {
@@ -333,6 +333,18 @@
   ]
 }
   </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied'
+    });
+    window.CRESTLINE_GA_ID = 'G-BMK0X0NL1C';
+  </script>
+  <script src="js/consent.js" defer></script>
 </head>
 <body id="top" data-page="faq">
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -545,7 +557,7 @@
             <div class="faq-list reveal">
               <details class="faq-item">
                 <summary class="faq-q">What information do you collect?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-                <div class="faq-a"><p>What you provide through intake — your name or alias, reply channel, platforms, links and context — plus correspondence and any information required for a platform or legal process. We do not use advertising trackers on this website.</p></div>
+                <div class="faq-a"><p>What you provide through intake — your name or alias, reply channel, platforms, links and context — plus correspondence and any information required for a platform or legal process. We do not use advertising trackers. Optional analytics loads only with your consent.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-q">Is the website form stored?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -553,7 +565,7 @@
               </details>
               <details class="faq-item">
                 <summary class="faq-q">Do you use cookies?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-                <div class="faq-a"><p>This website does not currently set advertising or analytics cookies. Fonts are self-hosted. Links to email or other third-party services leave this site and are governed by those providers. See the <a href="cookie-policy.html">Cookie Policy</a>.</p></div>
+                <div class="faq-a"><p>This website uses no advertising cookies. Optional Google Analytics loads only if you allow it in the privacy banner; it helps us count visits and understand which pages are used. You can decline or change your choice with Cookie settings in the footer. Fonts are self-hosted. See the <a href="cookie-policy.html">Cookie Policy</a>.</p></div>
               </details>
               <details class="faq-item">
                 <summary class="faq-q">Can I request deletion of my data?<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>

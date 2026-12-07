@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Website Cookie Policy | Crestline ORM</title>
-  <meta name="description" content="How Crestline ORM uses cookies and similar technologies. This website does not use advertising or analytics cookies.">
+  <meta name="description" content="How Crestline ORM uses cookies and optional Google Analytics. Analytics loads only with consent; no advertising cookies or cross-site tracking.">
   <meta name="author" content="Prince Kumar">
   <meta name="theme-color" content="#f6f3ee">
   <link rel="canonical" href="https://crestlineorm.com/cookie-policy">
@@ -12,8 +12,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Crestline ORM">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="No advertising or analytics cookies.">
-  <meta property="og:description" content="How Crestline ORM uses cookies and similar technologies. This website does not use advertising or analytics cookies.">
+  <meta property="og:title" content="Cookies and optional analytics.">
+  <meta property="og:description" content="How Crestline ORM uses cookies and optional Google Analytics. Analytics loads only with consent; no advertising cookies or cross-site tracking.">
   <meta property="og:url" content="https://crestlineorm.com/cookie-policy">
   <meta property="og:image" content="https://crestlineorm.com/assets/images/og-cover.png">
   <meta property="og:image:secure_url" content="https://crestlineorm.com/assets/images/og-cover.png">
@@ -22,8 +22,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Crestline ORM - private reputation defense and lawful platform removals">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="No advertising or analytics cookies.">
-  <meta name="twitter:description" content="How Crestline ORM uses cookies and similar technologies. This website does not use advertising or analytics cookies.">
+  <meta name="twitter:title" content="Cookies and optional analytics.">
+  <meta name="twitter:description" content="How Crestline ORM uses cookies and optional Google Analytics. Analytics loads only with consent; no advertising cookies or cross-site tracking.">
   <meta name="twitter:image" content="https://crestlineorm.com/assets/images/og-cover.png">
   <meta name="twitter:image:alt" content="Crestline ORM - private reputation defense and lawful platform removals">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -106,7 +106,7 @@
       "@id": "https://crestlineorm.com/cookie-policy#webpage",
       "url": "https://crestlineorm.com/cookie-policy",
       "name": "Cookie Policy | Crestline ORM",
-      "description": "How Crestline ORM uses cookies and similar technologies. This website does not use advertising or analytics cookies.",
+      "description": "How Crestline ORM uses cookies and optional Google Analytics. Analytics loads only with consent; no advertising cookies or cross-site tracking.",
       "isPartOf": {
         "@id": "https://crestlineorm.com/#website"
       },
@@ -139,6 +139,18 @@
   ]
 }
   </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied'
+    });
+    window.CRESTLINE_GA_ID = 'G-BMK0X0NL1C';
+  </script>
+  <script src="js/consent.js" defer></script>
 </head>
 <body id="top" data-page="legal">
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -242,7 +254,7 @@
       <div class="container">
         <p class="hero-eyebrow reveal"><span class="eyebrow-lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg></span>Cookies</p>
         <h1 class="page-title reveal">Cookie <em>Policy</em></h1>
-        <p class="page-lede reveal">This website is deliberately lightweight. It does not use advertising or analytics cookies, and fonts are self-hosted.</p>
+        <p class="page-lede reveal">This website is deliberately lightweight. It uses no advertising or cross-site tracking cookies, and optional Google Analytics loads only if you allow it.</p>
       </div>
     </section>
 
@@ -264,9 +276,9 @@
 
         <div class="legal-body">
           <div class="legal-meta">
-            <span>Last updated: 3 December 2026</span>
-            <span>Version 1.0</span>
-            <span>No advertising cookies</span>
+            <span>Last updated: 8 December 2026</span>
+            <span>Version 1.1</span>
+            <span>Optional analytics</span>
           </div>
 
           <div class="prose">
@@ -274,11 +286,11 @@
             <p>Cookies are small text files stored on your device by a website. Similar technologies include local storage, session storage, pixels and scripts. They can be used to remember preferences, keep a session active or track behaviour across websites.</p>
 
             <h2 id="site">2. Cookies on this site</h2>
-            <p>This website does not currently set advertising, analytics or cross-site tracking cookies. We do not use Google Analytics, advertising pixels or social media tracking scripts. Fonts are served from this website rather than a third-party font service.</p>
-            <p>If we add a feature that requires a cookie, we will update this policy and, where required, ask for consent before setting a non-essential cookie.</p>
+            <p>This website does not set advertising or cross-site tracking cookies. If you allow analytics, we use Google Analytics 4 (measurement ID G-BMK0X0NL1C) to count visits and understand which pages are useful. The Google tag is not loaded before you allow analytics, and analytics cookies are not set if you decline.</p>
+            <p>When allowed, Google may set <code>_ga</code> and <code>_ga_*</code> cookies to distinguish visitors and sessions. Data may include pages visited, approximate location, device and browser, referrer, and interactions. We disable Google Signals and ad personalisation. Google processes data under its own privacy policy. Fonts are served from this website rather than a third-party font service.</p>
 
             <h2 id="storage">3. Local storage</h2>
-            <p>This website does not currently use local storage or session storage to remember case details. Platform selections are passed to the contact page through the URL and then removed from the address bar. The form prepares a message and opens your email app; it does not store the submission on this website.</p>
+            <p>We store your cookie choice in local storage under <code>crestline-analytics-consent</code> so the banner does not appear on every page. It remains on your device until you clear browser storage or change your choice. We do not store case details in local storage. Platform selections are passed to the contact page through the URL and then removed from the address bar. The form prepares a message and opens your email app; it does not store the submission on this website.</p>
 
             <h2 id="third-party">4. Third-party links</h2>
             <p>When you click an email or other third-party service link, you leave this website and use a third-party service. Those services may set their own cookies and process information under their own privacy policies. We do not control their cookies or tracking.</p>
@@ -287,7 +299,7 @@
             <p>Our hosting provider may process standard server logs such as IP address, browser type, requested pages, timestamps and error data to keep the site available and secure. We do not use these logs for advertising or cross-site profiling.</p>
 
             <h2 id="control">6. Your controls</h2>
-            <p>You can block or delete cookies through your browser settings. Because this site does not rely on advertising or analytics cookies, blocking cookies should not affect the core browsing experience. Third-party services may require cookies to function after you leave this site.</p>
+            <p>Use “Allow” or “Decline” in the privacy banner. You can reopen it with “Cookie settings” in the footer. If you decline or withdraw consent, the Google tag is not loaded (or consent is updated) and we remove <code>_ga</code> cookies. You can also block or delete cookies in your browser settings; declining analytics should not affect core browsing. Third-party services may require cookies to function after you leave this site.</p>
 
             <h2 id="changes">7. Changes</h2>
             <p>We may update this policy if our use of cookies or similar technologies changes. The updated version will be posted on this page with a new date.</p>
@@ -301,7 +313,7 @@
               <a href="tel:+919263512507">+91 92635 12507</a>
               <span>Read our <a href="privacy-policy.html">Privacy Policy</a> for more information.</span>
             </div>
-            <p class="legal-note">This policy is a general template and should be reviewed by a qualified lawyer before launch, especially if you add analytics, advertising or embedded media.</p>
+            <p class="legal-note">This policy is a general template and should be reviewed by a qualified lawyer before launch.</p>
           </div>
         </div>
       </div>

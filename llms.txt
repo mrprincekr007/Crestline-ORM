@@ -37,6 +37,7 @@
 - Legal status: not a law firm; no legal advice or attorney-client relationship.
 - Outcomes: platforms make the final decision; no removal, ranking change or timeline is guaranteed.
 - Reuploads: removed content can be reuploaded or mirrored; monitoring may be included in scope.
+- Analytics: optional Google Analytics 4 (measurement ID G-BMK0X0NL1C) loads only after the visitor allows analytics cookies in the consent banner; no advertising cookies. Decline or change the choice via Cookie settings in the footer.
 
 ## Contact
 
