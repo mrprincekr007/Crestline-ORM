@@ -1,0 +1,20 @@
+/* TEAM */
+
+Developer: Prince Kumar
+Role: Website developer and technical maintainer
+Phone: +91 74887 39325
+WhatsApp: https://wa.me/917488739325
+Telegram: https://t.me/PRINCE_H4CKS
+
+/* SITE */
+
+Website: https://crestlineorm.com/
+Last update: 2026-12-07
+Language: English
+Doctype: HTML5
+Standards: HTML5, CSS3, JavaScript
+
+/* NOTE */
+
+Developer contact is for website and technical matters only.
+Service inquiries: support@crestlineorm.com

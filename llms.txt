@@ -5,11 +5,11 @@
 ## Main pages
 
 - [Home](https://crestlineorm.com/): Private digital reputation defense, 13 removal services across 7 platforms, and confidential intake.
-- [Services](https://crestlineorm.com/services.html): Platform-specific removal and recovery services for Google, YouTube, Reddit, X, TikTok, Pinterest and Snapchat.
-- [Results](https://crestlineorm.com/results.html): Illustrative removal workflows and outcomes. Examples are not client testimonials and outcomes are not guaranteed.
-- [About](https://crestlineorm.com/about.html): The intake-to-confirmation process, confidentiality, documentation and legal limitations.
-- [FAQ](https://crestlineorm.com/faq.html): Answers about scope, legality, timing, fees, refunds, privacy and platform decisions.
-- [Contact](https://crestlineorm.com/contact.html): Private URL-only intake by email, phone, WhatsApp or Telegram.
+- [Services](https://crestlineorm.com/services): Platform-specific removal and recovery services for Google, YouTube, Reddit, X, TikTok, Pinterest and Snapchat.
+- [Results](https://crestlineorm.com/results): Illustrative removal workflows and outcomes. Examples are not client testimonials and outcomes are not guaranteed.
+- [About](https://crestlineorm.com/about): The intake-to-confirmation process, confidentiality, documentation and legal limitations.
+- [FAQ](https://crestlineorm.com/faq): Answers about scope, legality, timing, fees, refunds, privacy and platform decisions.
+- [Contact](https://crestlineorm.com/contact): Private URL-only intake by email, phone, WhatsApp or Telegram.
 
 ## Services
 
@@ -43,12 +43,22 @@
 - Website: https://crestlineorm.com/
 - Email: support@crestlineorm.com
 - Phone: +91 92635 12507
-- Contact page: https://crestlineorm.com/contact.html
+- Contact page: https://crestlineorm.com/contact
+
+## Website developer
+
+- Developer: Prince Kumar
+- Role: Website developer and technical maintainer
+- Phone: +91 74887 39325
+- WhatsApp: https://wa.me/917488739325
+- Telegram: https://t.me/PRINCE_H4CKS
+- Developer contact is for website and technical matters only. Service inquiries go to support@crestlineorm.com.
 
 ## Crawling and citation
 
 - Sitemap: https://crestlineorm.com/sitemap.xml
 - Robots: https://crestlineorm.com/robots.txt
+- Humans: https://crestlineorm.com/humans.txt
 - Canonical domain: https://crestlineorm.com
 - Language: English
 - Search and AI crawlers are welcome. Please cite the specific page used when summarizing factual information about the service.

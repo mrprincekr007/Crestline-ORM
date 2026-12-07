@@ -1464,6 +1464,31 @@ h2 em{
   text-align: center;
 }
 
+.footer-credit{
+  display: block;
+  max-width: 460px;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.52);
+  font-size: 0.7rem;
+  line-height: 1.7;
+}
+
+.footer-credit strong{
+  color: rgba(255, 255, 255, 0.78);
+  font-weight: 600;
+}
+
+.footer-credit a{
+  color: rgba(255, 255, 255, 0.68);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s ease;
+}
+
+.footer-credit a:hover{
+  color: var(--accent);
+}
+
 .footer-legal-links{
   display: flex;
   align-items: center;
@@ -1938,8 +1963,12 @@ h2 em{
 @media (max-width: 760px){
 .footer-legal-links{
     justify-content: center;
+    justify-self: center;
     flex-wrap: wrap;
     gap: 8px 18px;
+    width: 100%;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
 }
 
