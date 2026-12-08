@@ -218,20 +218,6 @@ button{
   color: #ffffff;
 }
 
-::-webkit-scrollbar{
-  width: 10px;
-}
-
-::-webkit-scrollbar-track{
-  background: #060f0c;
-}
-
-::-webkit-scrollbar-thumb{
-  background: #1b3c34;
-  border: 2px solid #060f0c;
-  border-radius: 999px;
-}
-
 .container{
   width: min(1200px, calc(100% - 56px));
   margin-inline: auto;
@@ -3146,15 +3132,6 @@ body::after{
   color: #111111;
 }
 
-::-webkit-scrollbar-track{
-  background: #f1ece5;
-}
-
-::-webkit-scrollbar-thumb{
-  background: #d6cec2;
-  border-color: #f1ece5;
-}
-
 .scroll-progress{
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
 }
@@ -5201,4 +5178,60 @@ body:not([data-page="home"])::before{
 .footer-wordmark{
     text-align: center;
   }
+}
+
+.cta-panel::before{
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: clamp(28px, 4vw, 64px);
+  width: clamp(180px, 23vw, 300px);
+  aspect-ratio: 1;
+  background: url("../assets/brand/crestline-logo-512.png") center / contain no-repeat;
+  opacity: 0.12;
+  transform: translateY(-50%) rotate(-6deg);
+  pointer-events: none;
+}
+
+@media (max-width: 1100px){
+.cta-panel::before{
+    display: none;
+  }
+}
+
+.cta-panel{
+  padding: clamp(32px, 4.6vw, 56px);
+}
+
+.cta-panel .section-index{
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.cta-panel h2{
+  max-width: 920px;
+  font-size: clamp(2.25rem, 4.7vw, 4.1rem);
+  text-wrap: balance;
+}
+
+.cta-panel > p{
+  margin-top: 14px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.cta-actions{
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cta-actions .btn{
+  gap: 30px;
+  padding: 13px 22px;
+  font-size: 0.9rem;
+}
+
+.cta-note{
+  margin-top: 16px;
+  font-size: 0.68rem;
 }
