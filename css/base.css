@@ -4119,6 +4119,62 @@ h2 em{
   color: var(--accent);
 }
 
+.footer-brand{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+  margin-bottom: 22px;
+  color: #ffffff;
+  transition: opacity 0.2s ease;
+}
+
+.footer-brand:hover{
+  opacity: 0.78;
+}
+
+.footer-brand-copy{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.footer-brand-name{
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.footer-brand-tag{
+  color: rgba(255, 255, 255, 0.48);
+  font-family: var(--font-body);
+  font-size: 0.58rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.footer-brand-badge{
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 4px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 10px 24px -18px rgba(0, 0, 0, 0.65);
+}
+
+.footer-brand-badge img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .footer-col h4{
   color: rgba(255, 255, 255, 0.45);
 }
@@ -5093,4 +5149,56 @@ body:not([data-page="home"])::before{
   background:
     radial-gradient(44% 34% at 50% 104%, rgba(255, 216, 195, 0.3), transparent 72%),
     var(--bg);
+}
+
+@media (max-width: 760px){
+.footer-top{
+    align-items: center;
+    gap: 30px;
+  }
+
+.footer-statement{
+    width: 100%;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+.footer-brand{
+    margin-inline: auto;
+    margin-bottom: 20px;
+  }
+
+.footer-links{
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+  }
+
+.footer-col{
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px){
+.footer-links{
+    width: 100%;
+    max-width: 300px;
+    margin-inline: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    gap: 24px 34px;
+  }
+
+.footer-col:last-child{
+    width: 100%;
+  }
+
+.footer-col:last-child ul{
+    justify-content: center;
+    gap: 8px 18px;
+  }
+
+.footer-wordmark{
+    text-align: center;
+  }
 }

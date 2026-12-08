@@ -533,6 +533,7 @@
   right: 3%;
   bottom: -52px;
   width: 250px;
+  height: auto;
   opacity: 0.11;
   filter: invert(1);
   mix-blend-mode: screen;
@@ -807,17 +808,6 @@
   border-radius: 24px;
   background: #111111;
   color: #ffffff;
-}
-
-.bt-power-feature .bt-power-line{
-  position: absolute;
-  top: 0;
-  right: 0;
-  z-index: 0;
-  width: 130px;
-  height: 150px;
-  color: rgba(255, 255, 255, 0.8);
-  pointer-events: none;
 }
 
 .bt-power-feature > div{
@@ -1108,6 +1098,7 @@
   right: -36px;
   bottom: -62px;
   width: 360px;
+  height: auto;
   opacity: 0.12;
   filter: invert(1);
   mix-blend-mode: screen;
